@@ -25,7 +25,7 @@ A red warning appears on screen when a handgun, rifle or fire is detected.
 ```powershell
 git clone https://github.com/aswinevr-create/Weapon-and-Animal-Detection-System.git
 cd <Weapon-and-Animal-Detection-System>
-py -3.12 -m venv .venv
+py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
