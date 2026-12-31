@@ -21,7 +21,6 @@ A red warning appears on screen when a handgun, rifle or fire is detected.
 
 ## Installation
 
-Replace `<your-username>` and `<repo-name>` with your own.
 
 ```powershell
 git clone https://github.com/<your-username>/<repo-name>.git
