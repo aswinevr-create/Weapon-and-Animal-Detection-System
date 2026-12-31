@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Detection outputs and training runs
+runs/
+datasets/
+
+# Archives and test media
+*.zip
+*.mp4
+*.avi
+
+# Editor and OS files
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+.env
+
+# best.pt is deliberately NOT ignored: the project needs it to run
